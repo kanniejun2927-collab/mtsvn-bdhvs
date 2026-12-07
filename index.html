@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ủy ban Mặt trận Tổ quốc Việt Nam – Bình dân học vụ số</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html, body, button, input, select, textarea, th, td, label, summary {
+      font-family: "Times New Roman", Times, serif !important;
+    }
+    body {
+      font-size: 16px;
+      line-height: 1.65;
+    }
+    .hero-mttq {
+      background: linear-gradient(135deg, #8B1111 0%, #C81E1E 55%, #6F0D0D 100%);
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-red-700 selection:text-amber-300">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-red-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
+      <a href="#top" class="flex items-center gap-2.5 sm:gap-3.5 min-w-0">
+        <span class="w-11 h-11 sm:w-14 sm:h-14 rounded-xl bg-white border border-amber-300 shadow-sm p-1 overflow-hidden flex items-center justify-center shrink-0">
+          <img
+            src="logo.png"
+            alt="Biểu trưng Mặt trận Tổ quốc Việt Nam"
+            class="w-full h-full object-contain"
+            onerror="this.outerHTML='<span class=\'w-full h-full bg-red-700 text-amber-300 font-extrabold flex items-center justify-center text-base\'>★</span>'"
+          >
+        </span>
+        <div class="leading-tight truncate">
+          <p class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wide text-red-700 truncate">Ủy ban Mặt trận Tổ quốc Việt Nam</p>
+          <p class="text-sm sm:text-lg font-extrabold text-slate-900 truncate">Bình dân học vụ số</p>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-5 text-[15px] font-bold text-slate-700">
+        <a href="#muc-tieu" class="hover:text-red-700 transition">Mục tiêu</a>
+        <a href="#doi-tuong" class="hover:text-red-700 transition">Đối tượng</a>
+        <a href="#usp" class="hover:text-red-700 transition">Điểm nổi bật</a>
+        <a href="#van-de-giai-phap" class="hover:text-red-700 transition">Giải pháp</a>
+        <a href="#loi-ich" class="hover:text-red-700 transition">Lợi ích</a>
+        <a href="#social-proof" class="hover:text-red-700 transition">Thống kê</a>
+        <a href="#tu-lieu" class="hover:text-red-700 transition">Video &amp; Báo</a>
+        <a href="#faq" class="hover:text-red-700 transition">Hỏi đáp</a>
+      </nav>
+
+      <a href="#cta-form" class="px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-lg bg-red-700 hover:bg-red-800 text-amber-200 text-xs sm:text-[15px] font-bold shadow transition shrink-0">
+        Đăng ký tham gia
+      </a>
+    </div>
+  </header>
+
+  <!-- 4. HERO SECTION -->
+  <section id="top" class="hero-mttq text-white py-10 sm:py-16 lg:py-20 border-b-4 border-amber-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+      <div class="lg:col-span-7 space-y-4 sm:space-y-5">
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white text-red-950 text-xs sm:text-sm font-extrabold uppercase tracking-wide shadow-sm">
+          <span class="w-7 h-7 rounded-full overflow-hidden flex items-center justify-center shrink-0 p-0.5 border border-amber-300">
+            <img
+              src="logo.png"
+              alt="Logo MTTQ Việt Nam"
+              class="w-full h-full object-contain"
+              onerror="this.outerHTML='<span class=\'w-full h-full bg-red-700 text-amber-300 font-extrabold flex items-center justify-center text-xs\'>★</span>'"
+            >
+          </span>
+          <span>Ủy ban Trung ương MTTQ Việt Nam • Năm 2026</span>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold leading-snug">
+          “BÌNH DÂN HỌC VỤ SỐ”<br>
+          <span class="text-amber-300">“LÀM CHỦ CÔNG NGHỆ – AN TOÀN TRÊN MẠNG XÃ HỘI”</span>
+        </h1>
+
+        <p class="text-[15px] sm:text-lg text-red-50 leading-relaxed">
+          Đưa tri thức và kỹ năng số đến từng người dân — Nâng cao năng lực số, làm chủ công nghệ, bảo vệ dữ liệu cá nhân và phòng tránh lừa đảo trên không gian mạng.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+          <a href="#cta-form" class="px-5 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-red-950 font-extrabold text-[15px] sm:text-base text-center transition">
+            Đăng ký tham gia “Bình dân học vụ số”
+          </a>
+          <a href="#tu-lieu" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold text-[15px] sm:text-base text-center transition">
+            Xem phóng sự &amp; bài báo 3 địa phương
+          </a>
+        </div>
+      </div>
+
+      <!-- LỊCH TRÌNH 3 ĐIỂM CẦU XUỐNG HÀNG RÕ RÀNG -->
+      <div class="lg:col-span-5 bg-white/10 backdrop-blur border border-amber-300/35 rounded-2xl p-4 sm:p-6 space-y-3.5">
+        <div class="flex items-center justify-between gap-3 border-b border-white/15 pb-3">
+          <p class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-amber-300">Điểm nhấn 3 địa phương</p>
+          <span class="w-10 h-10 rounded-xl bg-white p-1 overflow-hidden flex items-center justify-center shrink-0 border border-amber-300">
+            <img
+              src="logo.png"
+              alt="Logo MTTQ"
+              class="w-full h-full object-contain"
+              onerror="this.outerHTML='<span class=\'w-full h-full bg-red-700 text-amber-300 font-extrabold flex items-center justify-center text-xs\'>★</span>'"
+            >
+          </span>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-white/10 border border-white/15 space-y-1 text-[15px]">
+          <p class="font-extrabold text-amber-300">+ Đồng Tháp (12 – 13/11/2026 tại Trường Đại học Tiền Giang):</p>
+          <p class="text-white">Tập huấn phát triển năng lực số (3 lớp, tổng khoảng 600 học viên), 5 gian hàng trải nghiệm công nghệ số, triển lãm công nghệ số &amp; trí tuệ nhân tạo, lễ phát động Chiến dịch “Thanh niên chung tay phổ cập kỹ năng số” và Ngày hội Mặt trận số.</p>
+          <p class="text-xs sm:text-sm text-amber-100 pt-1">
+            Phóng sự lễ phát động, Ngày hội Mặt trận số &amp; tập huấn 2026:
+            <a href="https://youtu.be/ld5UcMc8Ri4?si=HODEjRv3_PVp9XUl" target="_blank" rel="noopener noreferrer" class="underline font-bold text-amber-300 hover:text-white">Xem video trên YouTube</a>
+          </p>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-white/10 border border-white/15 space-y-1 text-[15px]">
+          <p class="font-extrabold text-amber-300">+ Gia Lai (19 – 20/11/2026 phối hợp tại Trường Đại học FPT Quy Nhơn):</p>
+          <p class="text-white">Lễ phát động phong trào “Bình dân học vụ số” và Chiến dịch “Thanh niên chung tay phổ cập kỹ năng số” năm 2026, Ngày hội Mặt trận số với 5 gian hàng công nghệ, 3 lớp tập huấn chuyên sâu cho 600 đại biểu/học viên và hỗ trợ 5 đội hình bình dân học vụ số.</p>
+          <p class="text-xs sm:text-sm text-amber-100 pt-1">
+            Phóng sự truyền hình (đoạn 04:10 – 05:30) — Trích đoạn hội nghị tập huấn “Bình dân học vụ số” năm 2026 tại Lào Cai (30/11 – 01/12/2026) cho cán bộ Mặt trận, đoàn thể, đoàn viên và hội viên:
+            <a href="https://www.facebook.com/share/v/1FccC8eCsx/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="underline font-bold text-amber-300 hover:text-white">Video gốc trên Facebook</a>
+          </p>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-white/10 border border-white/15 space-y-1 text-[15px]">
+          <p class="font-extrabold text-amber-300">+ Lào Cai (30/11 – 01/12/2026):</p>
+          <p class="text-white">Hội nghị tập huấn triển khai phong trào “Bình dân học vụ số” năm 2026 với hơn 400 học viên, chia lớp riêng theo nhóm đối tượng cán bộ Mặt trận/đoàn thể và đoàn viên/hội viên.</p>
+          <p class="text-xs sm:text-sm text-amber-100 pt-1">
+            Bài viết tham khảo:
+            <a href="https://baolaocai.vn/lao-cai-hon-400-hoc-vien-tham-gia-tap-huan-phong-trao-binh-dan-hoc-vu-so-nam-2026-post915806.html" target="_blank" rel="noopener noreferrer" class="underline font-bold text-amber-300 hover:text-white">Báo Lào Cai</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. CONVERSION GOAL (MỤC TIÊU CHUYỂN ĐỔI) -->
+  <section id="muc-tieu" class="py-10 sm:py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl border border-red-100 bg-red-50/40 p-5 sm:p-8 shadow-sm space-y-4">
+        <div>
+          <span class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-red-700">1. Conversion Goal</span>
+          <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-1">Mục tiêu chuyển đổi của chương trình</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-[15px] sm:text-base text-slate-800">
+          <div class="rounded-xl bg-white border border-red-100 p-4 shadow-sm">
+            <p class="leading-relaxed">
+              Thúc đẩy cán bộ MTTQ các cấp, tổ chức chính trị – xã hội, đoàn viên, thanh niên, hội viên và người dân đăng ký tham gia các lớp tập huấn phát triển năng lực số, trải nghiệm Ngày hội Mặt trận số và tham gia/kết nối các đội hình hỗ trợ tình nguyện “Bình dân học vụ số” tại địa phương.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white border border-amber-200 p-4 shadow-sm">
+            <p class="leading-relaxed">
+              Chuyển hóa hoạt động từ tham dự/điểm danh sang khả năng ứng dụng thực tế vào đời sống và công việc: sử dụng dịch vụ công trực tuyến, định danh điện tử (VNeID), thanh toán không dùng tiền mặt, khai thác nền tảng Mặt trận số / hệ thống điều hành tác nghiệp và bảo đảm an toàn trên không gian mạng.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. CHÂN DUNG KHÁCH HÀNG / NHÓM ĐỐI TƯỢNG TRỌNG TÂM -->
+  <section id="doi-tuong" class="py-10 sm:py-14 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div>
+        <span class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-red-700">2. Chân dung khách hàng / Nhóm đối tượng trọng tâm</span>
+        <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-1">Các nhóm đối tượng tham gia &amp; thụ hưởng</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="rounded-2xl bg-white border border-red-100 p-5 shadow-sm space-y-2">
+          <span class="inline-block px-3 py-0.5 rounded-full text-xs font-extrabold bg-red-100 text-red-800">Cán bộ MTTQ &amp; Tổ chức chính trị – xã hội</span>
+          <h3 class="text-lg font-extrabold text-slate-900">Cấp tỉnh, cấp xã</h3>
+          <p class="text-[15px] sm:text-base text-slate-700 leading-relaxed">
+            Cần nâng cao năng lực ứng dụng công nghệ số, sử dụng nền tảng Mặt trận số và Hệ thống thông tin điều hành tác nghiệp để chỉ đạo, điều hành, trao đổi thông tin, tuyên truyền, nắm bắt tình hình Nhân dân, giám sát và phản biện xã hội.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-amber-200 p-5 shadow-sm space-y-2">
+          <span class="inline-block px-3 py-0.5 rounded-full text-xs font-extrabold bg-amber-100 text-red-900">Đoàn viên, thanh niên, hội viên</span>
+          <h3 class="text-lg font-extrabold text-slate-900">Thành viên các tổ chức thành viên</h3>
+          <p class="text-[15px] sm:text-base text-slate-700 leading-relaxed">
+            Là lực lượng xung kích, tình nguyện, trở thành “hạt nhân số” trực tiếp hướng dẫn người dân theo tinh thần “người biết dùng dạy người chưa biết dùng” và “đi từng ngõ, gõ từng nhà, hướng dẫn từng người”, đồng thời thực hành AI và kiểm chứng thông tin.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-amber-200 p-5 shadow-sm space-y-2">
+          <span class="inline-block px-3 py-0.5 rounded-full text-xs font-extrabold bg-amber-100 text-red-900">Hỗ trợ “cầm tay chỉ việc”</span>
+          <h3 class="text-lg font-extrabold text-slate-900">Người cao tuổi, nhóm yếu thế &amp; địa bàn khó khăn / vùng sâu, vùng xa</h3>
+          <p class="text-[15px] sm:text-base text-slate-700 leading-relaxed">
+            Cần được hỗ trợ trực tiếp, dễ hiểu theo phương châm “cầm tay chỉ việc” để tiếp cận và sử dụng các tiện ích số thiết yếu.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-red-100 p-5 shadow-sm space-y-2">
+          <span class="inline-block px-3 py-0.5 rounded-full text-xs font-extrabold bg-red-100 text-red-800">Đời sống, sản xuất &amp; an toàn số</span>
+          <h3 class="text-lg font-extrabold text-slate-900">Người dân, công nhân, người lao động &amp; thành viên hợp tác xã</h3>
+          <p class="text-[15px] sm:text-base text-slate-700 leading-relaxed">
+            Cần trang bị kỹ năng số, ứng dụng trí tuệ nhân tạo (AI), sử dụng dịch vụ công/thanh toán điện tử an toàn và phòng tránh rủi ro, lừa đảo trên không gian mạng.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. USP (ĐIỂM KHÁC BIỆT / LỢI THẾ NỔI BẬT) -->
+  <section id="usp" class="py-10 sm:py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div>
+        <span class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-red-700">3. USP</span>
+        <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-1">Điểm khác biệt &amp; lợi thế nổi bật</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="rounded-2xl border-t-4 border-red-700 bg-red-50/30 p-5 shadow-sm space-y-2">
+          <h3 class="text-lg font-extrabold text-slate-900">Triển khai đồng bộ gắn với thực tiễn địa phương</h3>
+          <p class="text-[15px] sm:text-base text-slate-700 leading-relaxed">
+            Do Ủy ban Trung ương MTTQ Việt Nam phối hợp cùng địa phương và các cơ sở đào tạo (như Trường Đại học Tiền Giang tại Đồng Tháp, Trường Đại học FPT Quy Nhơn tại Gia Lai) tổ chức, bám sát nhu cầu thực tế của từng nhóm đối tượng.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border-t-4 border-amber-500 bg-amber-50/30 p-5 shadow-sm space-y-2">
+          <h3 class="text-lg font-extrabold text-slate-900">Kết hợp lễ phát động, ngày hội trải nghiệm và tập huấn chuyên sâu</h3>
+          <p class="text-[15px] sm:text-base text-slate-700 leading-relaxed">
+            Không chỉ phát động phong trào mà còn tổ chức các lớp tập huấn quy mô lớn (khoảng 200 học viên/lớp, tổng 600 học viên tại điểm cầu Đồng Tháp và Gia Lai; hơn 400 học viên tại Lào Cai) cùng 5 gian hàng trải nghiệm công nghệ số và triển lãm công nghệ số – trí tuệ nhân tạo.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border-t-4 border-red-900 bg-red-50/30 p-5 shadow-sm space-y-2">
+          <h3 class="text-lg font-extrabold text-slate-900">Duy trì lực lượng hỗ trợ trực tiếp tại cộng đồng</h3>
+          <p class="text-[15px] sm:text-base text-slate-700 leading-relaxed">
+            Ra mắt, trao hỗ trợ cho các đội hình “Bình dân học vụ số” (như hỗ trợ 5 đội hình bình dân học vụ số, mỗi đội 3 triệu đồng tại điểm cầu Gia Lai; điểm lại kết quả, trao hỗ trợ và xuất quân 5 đội hình tiêu biểu tại Đồng Tháp), hướng tới hiệu quả thực chất thay vì chỉ dừng ở điểm danh hay chứng chỉ.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. VẤN ĐỀ – GIẢI PHÁP -->
+  <section id="van-de-giai-phap" class="py-10 sm:py-14 bg-red-50/40 border-y border-red-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div>
+        <span class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-red-700">5. Vấn đề – Giải pháp</span>
+        <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-1">Thách thức thực tế &amp; hướng triển khai</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 rounded-2xl bg-white border border-red-200 p-5 sm:p-6 shadow-sm space-y-3">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-red-100 text-red-800">Vấn đề</span>
+          <p class="text-[15px] sm:text-base text-slate-800 leading-relaxed">
+            Chuyển đổi số diễn ra mạnh mẽ nhưng nhiều người dân — đặc biệt là người cao tuổi, nhóm yếu thế, bà con vùng sâu vùng xa, công nhân, người lao động và thành viên hợp tác xã — còn gặp khó khăn khi tiếp cận dịch vụ số và đối mặt với nguy cơ lừa đảo, thông tin giả mạo trên không gian mạng; đồng thời hiệu quả phong trào dễ bị hình thức nếu chỉ dừng ở điểm danh hoặc chứng chỉ.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 rounded-2xl bg-white border border-amber-300 p-5 sm:p-6 shadow-sm space-y-4">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-amber-100 text-red-900">Giải pháp</span>
+          <div class="space-y-3 text-[15px] sm:text-base text-slate-800">
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-4">
+              <p class="font-bold text-red-800 mb-1">Tổ chức tập huấn theo từng nhóm đối tượng</p>
+              <p class="leading-relaxed">
+                Hướng dẫn cán bộ MTTQ và đoàn thể cấp tỉnh, cấp xã khai thác nền tảng Mặt trận số và Hệ thống thông tin điều hành tác nghiệp; trang bị cho đoàn viên, hội viên kiến thức AI, cách viết prompt cơ bản, kiểm chứng thông tin AI và kỹ năng an toàn số.
+              </p>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-4">
+              <p class="font-bold text-red-800 mb-1">Phát huy vai trò xung kích &amp; lực lượng tại chỗ</p>
+              <p class="leading-relaxed">
+                Phát huy vai trò xung kích của tuổi trẻ và các đội hình “Bình dân học vụ số” theo phương châm “cầm tay chỉ việc”, “người biết dùng dạy người chưa biết dùng”, “đi từng ngõ, gõ từng nhà, hướng dẫn từng người” kết hợp huy động nguồn lực xã hội hóa.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. LỢI ÍCH & TÍNH NĂNG -->
+  <section id="loi-ich" class="py-10 sm:py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div>
+        <span class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-red-700">6. Lợi ích &amp; Tính năng</span>
+        <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-1">Nội dung &amp; giá trị chương trình</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm space-y-2">
+          <h3 class="text-base sm:text-lg font-extrabold text-red-800">Hướng dẫn tiện ích số thiết yếu</h3>
+          <p class="text-[15px] text-slate-700 leading-relaxed">
+            Cài đặt và sử dụng định danh điện tử (VNeID), thực hiện dịch vụ công / thủ tục hành chính trực tuyến, thanh toán không dùng tiền mặt và các nền tảng số phục vụ đời sống, sản xuất.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm space-y-2">
+          <h3 class="text-base sm:text-lg font-extrabold text-red-800">Nâng cao năng lực điều hành và tác nghiệp Mặt trận</h3>
+          <p class="text-[15px] text-slate-700 leading-relaxed">
+            Hỗ trợ cán bộ sử dụng nền tảng Mặt trận số và Hệ thống thông tin điều hành tác nghiệp MTTQ Việt Nam trong chỉ đạo, điều hành, xử lý công việc, tuyên truyền, nắm bắt tình hình Nhân dân, giám sát và phản biện xã hội.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm space-y-2">
+          <h3 class="text-base sm:text-lg font-extrabold text-red-800">Thực hành AI và kiểm chứng thông tin</h3>
+          <p class="text-[15px] text-slate-700 leading-relaxed">
+            Tìm hiểu vai trò, tác động của trí tuệ nhân tạo (AI), thực hành công cụ AI, xây dựng câu lệnh (prompt) cơ bản và kiểm chứng thông tin do AI cung cấp.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm space-y-2">
+          <h3 class="text-base sm:text-lg font-extrabold text-red-800">An toàn thông tin và phòng chống lừa đảo mạng</h3>
+          <p class="text-[15px] text-slate-700 leading-relaxed">
+            Hướng dẫn bảo vệ tài khoản, bảo vệ dữ liệu cá nhân, nhận diện lừa đảo trực tuyến, nội dung giả mạo và phân biệt thông tin thật, giả hoặc chưa đủ căn cứ xác thực.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm space-y-2 sm:col-span-2 lg:col-span-2">
+          <h3 class="text-base sm:text-lg font-extrabold text-red-800">Trải nghiệm thực tế</h3>
+          <p class="text-[15px] text-slate-700 leading-relaxed">
+            Tham gia các lớp tập huấn, gian hàng trải nghiệm công nghệ số và các hoạt động của Ngày hội Mặt trận số.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SOCIAL PROOF (BẢNG THỐNG KÊ CỘT DỌC SO SÁNH 3 TỈNH THÀNH + ĐỘI HÌNH + LÃNH ĐẠO) -->
+  <section id="social-proof" class="py-10 sm:py-14 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div>
+        <span class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-red-700">7. Social Proof</span>
+        <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-1">Bằng chứng thực tiễn &amp; thống kê so sánh 3 tỉnh thành</h2>
+      </div>
+
+      <!-- BẢNG THỐNG KÊ CỘT DỌC SO SÁNH 3 TỈNH THÀNH -->
+      <div class="rounded-2xl bg-white border border-red-100 shadow-sm overflow-x-auto">
+        <table class="w-full text-left border-collapse min-w-[600px] text-[15px]">
+          <thead>
+            <tr class="bg-red-800 text-amber-200">
+              <th class="py-3.5 px-4 font-extrabold border-b border-red-900 w-44">Tiêu chí so sánh</th>
+              <th class="py-3.5 px-4 font-extrabold border-b border-red-900">Đồng Tháp</th>
+              <th class="py-3.5 px-4 font-extrabold border-b border-red-900">Gia Lai</th>
+              <th class="py-3.5 px-4 font-extrabold border-b border-red-900">Lào Cai</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-slate-800">
+            <tr>
+              <td class="py-3 px-4 font-bold bg-red-50/50 text-red-900">Thời gian &amp; địa điểm</td>
+              <td class="py-3 px-4">12 – 13/11/2026 tại Trường Đại học Tiền Giang</td>
+              <td class="py-3 px-4">19 – 20/11/2026 phối hợp tại Trường Đại học FPT Quy Nhơn</td>
+              <td class="py-3 px-4">30/11 – 01/12/2026 tại tỉnh Lào Cai</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-bold bg-red-50/50 text-red-900">Quy mô tập huấn</td>
+              <td class="py-3 px-4">Khoảng 600 học viên tham gia 3 lớp tập huấn (mỗi lớp khoảng 200 người)</td>
+              <td class="py-3 px-4">600 đại biểu, học viên tham gia 3 lớp tập huấn chuyên sâu trong 2 ngày 19–20/11</td>
+              <td class="py-3 px-4">Hơn 400 học viên tham gia hội nghị tập huấn, chia lớp riêng theo nhóm đối tượng</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-bold bg-red-50/50 text-red-900">Gian hàng &amp; hoạt động</td>
+              <td class="py-3 px-4">5 gian hàng trải nghiệm công nghệ số, triển lãm công nghệ số &amp; AI, phát động Chiến dịch thanh niên &amp; Ngày hội Mặt trận số</td>
+              <td class="py-3 px-4">5 gian hàng công nghệ trong khuôn khổ Ngày hội Mặt trận số, phát động phong trào &amp; chiến dịch thanh niên năm 2026</td>
+              <td class="py-3 px-4">Tập huấn nền tảng Mặt trận số &amp; Hệ thống điều hành tác nghiệp; thực hành AI, viết prompt cơ bản, kiểm chứng thông tin &amp; an toàn số</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-bold bg-red-50/50 text-red-900">Đội hình cơ sở</td>
+              <td class="py-3 px-4">Điểm lại kết quả 5 đội hình “Bình dân học vụ số” tiêu biểu, trao hỗ trợ và ra mắt xuất quân hướng dẫn người dân</td>
+              <td class="py-3 px-4">Lãnh đạo Mặt trận hỗ trợ 5 đội hình bình dân học vụ số (mỗi đội 3 triệu đồng)</td>
+              <td class="py-3 px-4">Bồi dưỡng lực lượng cán bộ Mặt trận/đoàn thể cấp tỉnh, xã và đoàn viên, hội viên lan tỏa kỹ năng số</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <div class="rounded-2xl bg-white border border-amber-200 p-5 shadow-sm space-y-2">
+          <h3 class="text-base sm:text-lg font-extrabold text-red-800">Hoạt động đội hình cơ sở</h3>
+          <p class="text-[15px] text-slate-700 leading-relaxed">
+            Tại Đồng Tháp, Ban Tổ chức điểm lại kết quả của 5 đội hình “Bình dân học vụ số” tiêu biểu, trao hỗ trợ và ra mắt xuất quân để tiếp tục hướng dẫn người dân; tại Gia Lai, lãnh đạo Mặt trận hỗ trợ 5 đội hình bình dân học vụ số (mỗi đội 3 triệu đồng).
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-red-100 p-5 shadow-sm space-y-2">
+          <h3 class="text-base sm:text-lg font-extrabold text-red-800">Sự đồng hành của lãnh đạo và đơn vị phối hợp</h3>
+          <p class="text-[15px] text-slate-700 leading-relaxed">
+            Có sự tham dự và phát biểu chỉ đạo/hưởng ứng của lãnh đạo Cơ quan Ủy ban Trung ương MTTQ Việt Nam (ông Nguyễn Hải Nam, Phó Chánh Văn phòng Cơ quan UBTW MTTQ Việt Nam) và lãnh đạo MTTQ/Đoàn thể địa phương (ông Lê Hoàng Quyết tại Đồng Tháp; bà Hồ Thị Kim Thu tại Gia Lai), phối hợp cùng Trường Đại học Tiền Giang và Trường Đại học FPT Quy Nhơn.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. OFFER (QUYỀN LỢI / CHƯƠNG TRÌNH THAM GIA DÀNH CHO NGƯỜI ĐĂNG KÝ) -->
+  <section id="offer" class="py-10 sm:py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl bg-red-900 text-amber-50 p-5 sm:p-8 border-b-4 border-amber-400 shadow-sm space-y-4">
+        <div>
+          <span class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-amber-300">8. Offer</span>
+          <h2 class="text-xl sm:text-3xl font-extrabold text-white mt-1">Quyền lợi &amp; chương trình tham gia</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-[15px] sm:text-base">
+          <div class="rounded-xl bg-white/10 border border-amber-300/30 p-4">
+            <p class="leading-relaxed">
+              Tham gia miễn phí các lớp tập huấn phát triển năng lực số, trải nghiệm gian hàng công nghệ số và hoạt động hưởng ứng phong trào “Bình dân học vụ số” / Ngày hội Mặt trận số theo từng đợt/địa bàn tổ chức.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white/10 border border-amber-300/30 p-4">
+            <p class="leading-relaxed">
+              Được hướng dẫn trực tiếp, dễ hiểu (“cầm tay chỉ việc”), kết nối với các đội hình tình nguyện “Bình dân học vụ số” tại địa phương để hỗ trợ thao tác dịch vụ công, định danh điện tử, thanh toán số và kỹ năng an toàn trên không gian mạng.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LƯỚI 2 PHẦN: VIDEO PHÓNG SỰ & DANH SÁCH BÀI BÁO DẪN NGUỒN THEO TỪNG TỈNH -->
+  <section id="tu-lieu" class="py-10 sm:py-14 bg-red-50/40 border-y border-red-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div>
+        <span class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-red-700">Tư liệu truyền thông &amp; dẫn nguồn</span>
+        <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-1">Video phóng sự nổi bật &amp; danh sách bài báo theo từng tỉnh</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
+        <!-- BÊN TRÁI: VIDEO PHÓNG SỰ -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="rounded-2xl bg-white border border-red-100 p-4 sm:p-5 shadow-sm space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-red-100 text-red-800">Đồng Tháp</span>
+              <span class="text-xs font-bold text-slate-500">Truyền hình Đồng Tháp</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-extrabold text-slate-900">
+              Phóng sự lễ phát động Chiến dịch “Thanh niên chung tay phổ cập kỹ năng số”, Ngày hội Mặt trận số &amp; tập huấn 2026 tại Trường Đại học Tiền Giang (12 – 13/11/2026)
+            </h3>
+            <div class="aspect-video w-full rounded-xl overflow-hidden bg-slate-900 border border-slate-200">
+              <iframe
+                src="https://www.youtube.com/embed/ld5UcMc8Ri4"
+                title="Truyền hình Đồng Tháp - Chiến dịch Thanh niên chung tay phổ cập kỹ năng số"
+                class="w-full h-full"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p class="text-sm text-slate-700">
+              Link xem:
+              <a href="https://youtu.be/ld5UcMc8Ri4?si=HODEjRv3_PVp9XUl" target="_blank" rel="noopener noreferrer" class="font-bold text-red-700 hover:underline">
+                https://youtu.be/ld5UcMc8Ri4?si=HODEjRv3_PVp9XUl
+              </a>
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-amber-200 p-4 sm:p-5 shadow-sm space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-amber-100 text-red-900">Lào Cai (04:10 – 05:30)</span>
+              <span class="text-xs font-bold text-slate-500">Phóng sự truyền hình</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-extrabold text-slate-900">
+              Phóng sự truyền hình (đoạn 04:10 – 05:30) — Trích đoạn hội nghị tập huấn triển khai phong trào “Bình dân học vụ số” năm 2026 tại Lào Cai (30/11 – 01/12/2026) cho cán bộ Mặt trận, đoàn thể, đoàn viên và hội viên
+            </h3>
+            <div class="aspect-video w-full rounded-xl overflow-hidden bg-slate-950 border border-slate-200">
+              <video controls preload="metadata" class="w-full h-full object-contain">
+                <source src="lao-cai-0410-0530.mp4" type="video/mp4">
+                Trình duyệt chưa hỗ trợ phát video trực tiếp.
+              </video>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Để phát thẳng đoạn 04:10 – 05:30 mà không cần tua tay, đặt file cắt <code class="font-bold text-slate-900">lao-cai-0410-0530.mp4</code> cùng thư mục với <code class="font-bold text-slate-900">index.html</code>.
+            </p>
+            <p class="text-sm text-slate-700">
+              Link video gốc trên Facebook:
+              <a href="https://www.facebook.com/share/v/1FccC8eCsx/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="font-bold text-red-700 hover:underline">
+                https://www.facebook.com/share/v/1FccC8eCsx/?mibextid=wwXIfr
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <!-- BÊN PHẢI: DANH SÁCH BÀI BÁO DẪN NGUỒN THEO TỪNG TỈNH -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5 shadow-sm space-y-3">
+            <h3 class="text-base sm:text-lg font-extrabold text-red-800 border-b border-slate-200 pb-2">Đồng Tháp</h3>
+            <ul class="space-y-2.5 text-sm sm:text-[15px]">
+              <li>
+                <a href="https://m.mattran.org.vn/hoat-dong-mat-tran-dia-phuong/phat-dong-chien-dich-thanh-nien-chung-tay-pho-cap-ky-nang-so-75446.html" target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 hover:text-red-700 hover:underline">
+                  Website MTTQ Việt Nam (m.mattran.org.vn) — Phát động Chiến dịch “Thanh niên chung tay phổ cập kỹ năng số”
+                </a>
+              </li>
+              <li>
+                <a href="https://baodongthap.vn/phat-dong-chien-dich-thanh-nien-chung-tay-pho-cap-ky-nang-so--a247156.html" target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 hover:text-red-700 hover:underline">
+                  Báo Đồng Tháp (baodongthap.vn) — Phát động Chiến dịch “Thanh niên chung tay phổ cập kỹ năng số”
+                </a>
+              </li>
+              <li>
+                <a href="https://tienphong.vn/thanh-nien-chung-tay-pho-cap-ky-nang-so-post1893832.tpo" target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 hover:text-red-700 hover:underline">
+                  Báo Tiền Phong (tienphong.vn) — Thanh niên chung tay phổ cập kỹ năng số
+                </a>
+              </li>
+              <li>
+                <a href="https://vtv.vn/dong-thap-phat-dong-phong-trao-thanh-nien-pho-cap-ky-nang-so-100261113094316656.htm" target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 hover:text-red-700 hover:underline">
+                  VTV (vtv.vn) — Đồng Tháp phát động phong trào thanh niên phổ cập kỹ năng số
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5 shadow-sm space-y-3">
+            <h3 class="text-base sm:text-lg font-extrabold text-red-800 border-b border-slate-200 pb-2">Gia Lai</h3>
+            <ul class="space-y-2.5 text-sm sm:text-[15px]">
+              <li>
+                <a href="https://baogialai.com.vn/phat-dong-huong-ung-phong-trao-binh-dan-hoc-vu-so-va-cac-hoat-trien-nang-luc-so-post605407.html" target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 hover:text-red-700 hover:underline">
+                  Báo Gia Lai — Phát động hưởng ứng phong trào “Bình dân học vụ số” và các hoạt động phát triển năng lực số
+                </a>
+              </li>
+              <li>
+                <a href="https://daidoanket.vn/gia-lai-phat-dong-phong-trao-binh-dan-hoc-vu-so-dua-ky-nang-so-den-tung-nguoi-dan.html" target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 hover:text-red-700 hover:underline">
+                  Báo Đại Đoàn Kết (daidoanket.vn) — Gia Lai: Phát động phong trào “Bình dân học vụ số”, đưa kỹ năng số đến từng người dân
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-slate-200 p-4 sm:p-5 shadow-sm space-y-3">
+            <h3 class="text-base sm:text-lg font-extrabold text-red-800 border-b border-slate-200 pb-2">Lào Cai</h3>
+            <ul class="space-y-2.5 text-sm sm:text-[15px]">
+              <li>
+                <a href="https://baolaocai.vn/lao-cai-hon-400-hoc-vien-tham-gia-tap-huan-phong-trao-binh-dan-hoc-vu-so-nam-2026-post915806.html" target="_blank" rel="noopener noreferrer" class="font-bold text-slate-900 hover:text-red-700 hover:underline">
+                  Báo Lào Cai (baolaocai.vn) — Lào Cai: Hơn 400 học viên tham gia tập huấn phong trào “Bình dân học vụ số” năm 2026
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FAQ (CÂU HỎI THƯỜNG GẶP) -->
+  <section id="faq" class="py-10 sm:py-14 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <div>
+        <span class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-red-700">9. FAQ</span>
+        <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-1">Câu hỏi thường gặp</h2>
+      </div>
+
+      <div class="space-y-3">
+        <details class="rounded-xl bg-slate-50 border border-slate-200 p-4 sm:p-5" open>
+          <summary class="font-extrabold text-slate-900 text-[15px] sm:text-base cursor-pointer">Ai có thể tham gia?</summary>
+          <p class="mt-2.5 text-[15px] sm:text-base text-slate-700 leading-relaxed">
+            Cán bộ MTTQ Việt Nam và các tổ chức chính trị – xã hội các cấp, đoàn viên, thanh niên, hội viên, người dân, người cao tuổi, nhóm yếu thế, công nhân, người lao động và thành viên hợp tác xã tại các địa bàn triển khai.
+          </p>
+        </details>
+
+        <details class="rounded-xl bg-slate-50 border border-slate-200 p-4 sm:p-5">
+          <summary class="font-extrabold text-slate-900 text-[15px] sm:text-base cursor-pointer">Các nội dung tập huấn có chia theo từng đối tượng không?</summary>
+          <p class="mt-2.5 text-[15px] sm:text-base text-slate-700 leading-relaxed">
+            Có; chương trình được thiết kế phù hợp từng nhóm như lớp dành cho cán bộ Mặt trận và đoàn thể cấp tỉnh, cấp xã về nền tảng Mặt trận số và hệ thống điều hành tác nghiệp, cùng lớp dành cho đoàn viên, hội viên về AI, kiểm chứng thông tin và an toàn số.
+          </p>
+        </details>
+
+        <details class="rounded-xl bg-slate-50 border border-slate-200 p-4 sm:p-5">
+          <summary class="font-extrabold text-slate-900 text-[15px] sm:text-base cursor-pointer">Hiệu quả phong trào được đánh giá thế nào?</summary>
+          <p class="mt-2.5 text-[15px] sm:text-base text-slate-700 leading-relaxed">
+            Trọng tâm là khả năng người dân và học viên ứng dụng kỹ năng số an toàn, hiệu quả vào thực tiễn đời sống và công việc hằng ngày, duy trì thường xuyên tại khu dân cư thay vì chỉ dừng ở điểm danh hay chứng chỉ.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FORM / NÚT CTA (KÊU GỌI HÀNH ĐỘNG & KẾT NỐI GOOGLE SHEET) -->
+  <section id="cta-form" class="py-10 sm:py-14 bg-red-50/50 border-t border-red-100">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl bg-white border border-red-200 p-5 sm:p-8 shadow-sm space-y-5">
+        <div>
+          <span class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-red-700">10. Form / Nút CTA</span>
+          <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+            Đăng ký tham gia “Bình dân học vụ số” / Tham gia tập huấn &amp; hỗ trợ kỹ năng số / Tìm hiểu &amp; kết nối đội hình tại địa phương
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600 mt-1">
+            Điền thông tin bên dưới để ghi nhận đăng ký và kết nối dữ liệu với Google Sheets.
+          </p>
+        </div>
+
+        <form id="mttq-sheet-form" class="space-y-4 text-[15px]">
+          <div>
+            <label for="ho_ten" class="block font-bold text-slate-900 mb-1">Họ và tên *</label>
+            <input id="ho_ten" name="ho_ten" type="text" required placeholder="Nhập họ và tên" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-50 border border-slate-300 focus:bg-white focus:border-red-700 focus:outline-none">
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="so_dien_thoai" class="block font-bold text-slate-900 mb-1">Số điện thoại *</label>
+              <input id="so_dien_thoai" name="so_dien_thoai" type="tel" required placeholder="Nhập số điện thoại" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-50 border border-slate-300 focus:bg-white focus:border-red-700 focus:outline-none">
+            </div>
+            <div>
+              <label for="email" class="block font-bold text-slate-900 mb-1">Email liên hệ</label>
+              <input id="email" name="email" type="email" placeholder="example@domain.vn" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-50 border border-slate-300 focus:bg-white focus:border-red-700 focus:outline-none">
+            </div>
+          </div>
+
+          <div>
+            <label for="dia_ban" class="block font-bold text-slate-900 mb-1">Tỉnh/thành phố &amp; xã/phường/khu dân cư *</label>
+            <input id="dia_ban" name="dia_ban" type="text" required placeholder="Ví dụ: Đồng Tháp / Gia Lai / Lào Cai — xã/phường/khu dân cư" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-50 border border-slate-300 focus:bg-white focus:border-red-700 focus:outline-none">
+          </div>
+
+          <div>
+            <label for="nhom_doi_tuong" class="block font-bold text-slate-900 mb-1">Nhóm đối tượng *</label>
+            <select id="nhom_doi_tuong" name="nhom_doi_tuong" required class="w-full px-3.5 py-2.5 rounded-lg bg-slate-50 border border-slate-300 focus:bg-white focus:border-red-700 focus:outline-none">
+              <option value="Cán bộ MTTQ/đoàn thể">Cán bộ MTTQ/đoàn thể</option>
+              <option value="Đoàn viên/thanh niên/hội viên">Đoàn viên/thanh niên/hội viên</option>
+              <option value="Người dân/người cao tuổi/công nhân/HTX">Người dân/người cao tuổi/công nhân/HTX</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="nhu_cau_chinh" class="block font-bold text-slate-900 mb-1">Nhu cầu chính *</label>
+            <select id="nhu_cau_chinh" name="nhu_cau_chinh" required class="w-full px-3.5 py-2.5 rounded-lg bg-slate-50 border border-slate-300 focus:bg-white focus:border-red-700 focus:outline-none">
+              <option value="Tập huấn năng lực số / Nền tảng Mặt trận số & điều hành tác nghiệp">Tập huấn năng lực số / Nền tảng Mặt trận số &amp; điều hành tác nghiệp</option>
+              <option value="Hỗ trợ VNeID, dịch vụ công, thanh toán số">Hỗ trợ VNeID, dịch vụ công, thanh toán số</option>
+              <option value="An toàn thông tin & phòng tránh lừa đảo mạng">An toàn thông tin &amp; phòng tránh lừa đảo mạng</option>
+              <option value="Tham gia đội hình tình nguyện hỗ trợ cộng đồng">Tham gia đội hình tình nguyện hỗ trợ cộng đồng</option>
+            </select>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-red-700 hover:bg-red-800 text-amber-200 font-extrabold text-base shadow transition">
+            Gửi đăng ký tham gia “Bình dân học vụ số”
+          </button>
+        </form>
+
+        <div id="form-status" class="hidden rounded-xl p-4 text-sm sm:text-base font-bold"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHÂN TRANG (ĐỎ SẪM, TRỤ SỞ & NGUỒN THÔNG TIN TỔNG HỢP) -->
+  <footer class="bg-red-950 text-red-50 py-10 sm:py-12 border-t-4 border-amber-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm sm:text-[15px]">
+      <div class="space-y-2">
+        <div class="flex items-center gap-3 mb-2">
+          <span class="w-12 h-12 rounded-xl bg-white p-1 overflow-hidden flex items-center justify-center shrink-0 border border-amber-400">
+            <img
+              src="logo.png"
+              alt="Logo MTTQ Việt Nam"
+              class="w-full h-full object-contain"
+              onerror="this.outerHTML='<span class=\'w-full h-full bg-red-700 text-amber-300 font-extrabold flex items-center justify-center text-xs\'>★</span>'"
+            >
+          </span>
+          <div>
+            <p class="font-extrabold text-amber-300 leading-tight">ỦY BAN MẶT TRẬN TỔ QUỐC VIỆT NAM</p>
+            <p class="text-xs sm:text-sm font-bold text-white">Bình dân học vụ số</p>
+          </div>
+        </div>
+        <p class="text-red-100">Địa chỉ: Số 46, phố Tràng Thi, phường Hoàn Kiếm, Hà Nội</p>
+        <p class="text-red-100">Điện thoại: 02439287401</p>
+      </div>
+
+      <div class="space-y-1.5">
+        <p class="font-extrabold text-amber-300 uppercase text-xs sm:text-sm tracking-wider mb-2">Điều hướng nhanh</p>
+        <a href="#muc-tieu" class="block hover:text-amber-300">1. Mục tiêu chuyển đổi</a>
+        <a href="#doi-tuong" class="block hover:text-amber-300">2. Chân dung đối tượng</a>
+        <a href="#social-proof" class="block hover:text-amber-300">7. Thống kê 3 tỉnh thành</a>
+        <a href="#tu-lieu" class="block hover:text-amber-300">Video phóng sự &amp; Bài báo</a>
+        <a href="#cta-form" class="block hover:text-amber-300">10. Đăng ký tham gia</a>
+      </div>
+
+      <div class="space-y-1.5">
+        <p class="font-extrabold text-amber-300 uppercase text-xs sm:text-sm tracking-wider mb-2">Nguồn thông tin tổng hợp</p>
+        <p class="text-red-100">• Đồng Tháp: Website MTTQ Việt Nam (m.mattran.org.vn), Báo Đồng Tháp (baodongthap.vn), Báo Tiền Phong (tienphong.vn), VTV (vtv.vn), Truyền hình Đồng Tháp (youtu.be/ld5UcMc8Ri4).</p>
+        <p class="text-red-100">• Gia Lai: Báo Đại Đoàn Kết (daidoanket.vn).</p>
+        <p class="text-red-100">• Lào Cai: Báo Lào Cai (baolaocai.vn).</p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 pt-6 border-t border-red-800 text-center text-xs sm:text-sm text-red-200">
+      Ủy ban Mặt trận Tổ quốc Việt Nam • Số 46, phố Tràng Thi, phường Hoàn Kiếm, Hà Nội • ĐT: 02439287401
+    </div>
+  </footer>
+
+  <script>
+    // Dán URL Google Apps Script Web App của bạn vào đây để lưu dữ liệu form thẳng vào Google Sheets:
+    const GOOGLE_SHEET_WEBHOOK_URL = "";
+
+    const form = document.getElementById("mttq-sheet-form");
+    const statusBox = document.getElementById("form-status");
+
+    form.addEventListener("submit", async function (e) {
+      e.preventDefault();
+
+      const payload = {
+        thoi_gian: new Date().toISOString(),
+        ho_ten: document.getElementById("ho_ten").value.trim(),
+        so_dien_thoai: document.getElementById("so_dien_thoai").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        dia_ban: document.getElementById("dia_ban").value.trim(),
+        nhom_doi_tuong: document.getElementById("nhom_doi_tuong").value,
+        nhu_cau_chinh: document.getElementById("nhu_cau_chinh").value
+      };
+
+      statusBox.className = "rounded-xl p-4 text-sm sm:text-base font-bold bg-amber-50 border border-amber-300 text-red-950";
+      statusBox.textContent = "Đang gửi thông tin đăng ký...";
+      statusBox.classList.remove("hidden");
+
+      if (!GOOGLE_SHEET_WEBHOOK_URL) {
+        statusBox.className = "rounded-xl p-4 text-sm sm:text-base font-bold bg-emerald-50 border border-emerald-300 text-emerald-900";
+        statusBox.textContent = `Đã ghi nhận thông tin của ${payload.ho_ten} (${payload.nhom_doi_tuong} – ${payload.dia_ban}). Hãy dán link Google Apps Script vào GOOGLE_SHEET_WEBHOOK_URL để lưu tự động vào Google Sheets.`;
+        form.reset();
+        return;
+      }
+
+      try {
+        await fetch(GOOGLE_SHEET_WEBHOOK_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        statusBox.className = "rounded-xl p-4 text-sm sm:text-base font-bold bg-emerald-50 border border-emerald-300 text-emerald-900";
+        statusBox.textContent = `Đã gửi đăng ký của ${payload.ho_ten} lên Google Sheets thành công.`;
+        form.reset();
+      } catch (err) {
+        statusBox.className = "rounded-xl p-4 text-sm sm:text-base font-bold bg-red-50 border border-red-300 text-red-900";
+        statusBox.textContent = "Có lỗi khi gửi dữ liệu tới Google Sheets. Vui lòng thử lại.";
+      }
+    });
+  </script>
+</body>
+</html>
